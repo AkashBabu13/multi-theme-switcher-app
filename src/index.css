@@ -23,3 +23,27 @@ div {
   scrollbar-width: none;
   -ms-overflow-style: none;
 }
+
+/* src/index.css */
+@media (max-width: 600px) {
+
+  header,
+  main,
+  aside {
+    padding: 12px !important;
+  }
+
+  aside {
+    width: 100% !important;
+    min-height: auto !important;
+    margin-bottom: 16px;
+  }
+
+  main {
+    padding-top: 60px !important;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
