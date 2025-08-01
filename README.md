@@ -1,46 +1,43 @@
-# Getting Started with Create React App
+# Multi-Theme Switcher App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A React + TypeScript web application featuring a dynamic theme switcher, responsive layouts, and API integration. Users can choose between three visually distinct themes, each changing colors, fonts, structure, and layout. Theme selection persists across reloads.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- **Three Unique Themes:**
+  - Minimalist (light, sans-serif, simple layout)
+  - Dark Sidebar (dark, serif, sidebar navigation)
+  - Colorful Card Grid (playful, Google Font, card-based grid)
+- **Theme Switcher:** Dropdown in the header for instant theme changes
+- **Animated Transitions:** Smooth visual changes between themes
+- **Responsive Design:** Works on desktop and mobile
+- **API Integration:** Fetches product data from [FakeStore API](https://fakestoreapi.com/products)
+- **React Router:** Multi-page navigation (Home, About, Contact)
+- **Theme Persistence:** Remembers user’s theme choice using localStorage
+- **Contact Form:** Includes a form with instant feedback and Google Maps integration
+- **Security:** No sensitive data exposed, safe API usage, and best practices followed
 
-### `npm start`
+## Setup
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+```bash
+git clone <your-repo-url>
+cd multi-theme-switcher-app
+npm install
+npm start
+```
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## Usage
 
-### `npm test`
+- Select a theme from the dropdown in the header.
+- Browse products on the Home page.
+- Explore About and Contact pages to see theme effects.
+- Use the Contact form to send a message (shows confirmation).
+- Click the address link to view location on Google Maps.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Technologies
 
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
-
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
-
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
+- React
+- TypeScript
+- Styled-components
+- React Router
+- Context API
