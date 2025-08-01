@@ -20,7 +20,7 @@ A React + TypeScript web application featuring a dynamic theme switcher, respons
 ## Setup
 
 ```bash
-git clone <your-repo-url>
+git clone <https://github.com/AkashBabu13/multi-theme-switcher-app>
 cd multi-theme-switcher-app
 npm install
 npm start
